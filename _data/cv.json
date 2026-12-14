@@ -58,7 +58,7 @@
   "languages": [],
   "interests": [],
   "references": [],
-  "publications": [],
+  "publications": [,
     {
       "name": "",
       "publisher": "",
@@ -74,7 +74,7 @@
       "date": "01/16/2026",
       "location": "100 S W Temple St, Salt Lake City, UT-84101",
       "description": "I will present a poster on the properties and how capable Gaia is of detecting binary stars from simulations of high-mass stellar streams"
-    }
+    },
     {
       "name": "Spatial Distribution of Galaxies in Galaxies Clusters Selected by the RedmaPPer Algorithm from SDSS Data",
       "event": "BU UROP Symposium",
