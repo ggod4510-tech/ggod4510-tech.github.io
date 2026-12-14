@@ -4,11 +4,11 @@
     "email": "ggod4510@gmail.com",
     "phone": "848-668-3080",
     "website": "https://ggod4510-tech.github.io",
-    "summary": "Currently an undergraduate student at Boston University. Short biography for the left-hand sidebar",
+    "summary": "Post-bach from Boston University. Short biography for the left-hand sidebar",
     "location": {
-      "address": "725 Commonwealth Avenue, Boston, MA 02215",
-      "postalCode": "02215",
-      "city": "Boston",
+      "address": "312 Edison Glen Ter",
+      "postalCode": "08837",
+      "city": "Edison",
       "countryCode": "US",
       "region": "North America"
     },
@@ -28,7 +28,7 @@
       "studyType": "",
       "startDate": "09/04/2023",
       "endDate": "01/15/2027",
-      "gpa": 3.68,
+      "gpa": 3.64,
       "courses": [
         "Introduction to Astronomy I",
         "Introduction to Astronomy II",
@@ -55,7 +55,7 @@
     "Photometry",
     "Python Coding"
   ],
-  "languages": [],
+  "languages": [English, Spanish, Bengali],
   "interests": [],
   "references": [],
   "publications": [
@@ -76,18 +76,18 @@
   ],
   "presentations": [
     {
-      "name": "",
-      "event": "",
-      "date": "",
-      "location": "",
-      "description": ""
-    },
+      "name": "Properties and Gaia's Detection Capabilities of Simulated Binary Stars in High-Mass GC Stellar Streams ",
+      "event": "AAS 49th Annual Winter Meeting",
+      "date": "01/16/2026",
+      "location": "100 S W Temple St, Salt Lake City, UT-84101",
+      "description": "I will present a poster on the properties and how capable Gaia is of detecting binary stars from simulations of high-mass stellar streams"
+    }
     {
-      "name": "",
-      "event": "",
-      "date": "",
-      "location": "",
-      "description": ""
+      "name": "Spatial Distribution of Galaxies in Galaxies Clusters Selected by the RedmaPPer Algorithm from SDSS Data",
+      "event": "BU UROP Symposium",
+      "date": "10/16/2026",
+      "location": "775 Commonwealth Ave, Boston, MA-02215",
+      "description": "Presented a poster on the spatial distribution of galaxies in galaxies clusters selected by the RedmaPPer algorithm from SDSS data"
     }
   ]
 }
